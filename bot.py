@@ -77,7 +77,7 @@ async def bot(runner_args: RunnerArguments):
             session_properties=SessionProperties(
                 audio=AudioConfiguration(
                     input=AudioInput(transcription=InputAudioTranscription(language=LANGUAGE)),
-                    output=AudioOutput(voice="marin"),
+                    output=AudioOutput(voice="limops"),
                 )
             ),
         ),
