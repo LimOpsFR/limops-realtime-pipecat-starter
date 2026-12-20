@@ -1,0 +1,8 @@
+agent_name = "limops-receptionist"
+secret_set = "limops-receptionist-secrets"
+agent_profile = "agent-1x"
+
+[scaling]
+	# Agents kept ready, so a session starts at once. They are billed while idle.
+	# With 0, the first session after a quiet spell waits for an agent to start.
+	min_agents = 0

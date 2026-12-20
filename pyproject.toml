@@ -1,0 +1,28 @@
+[project]
+name = "limops-realtime-pipecat-starter"
+version = "1.0.0"
+description = "A voice agent built with Pipecat and the LimOps Realtime API"
+# onnxruntime, a pipecat-ai dependency, has no Python 3.15 wheels yet.
+requires-python = ">=3.11, <3.15"
+dependencies = [
+    "pipecat-ai[daily,runner,webrtc,websocket]>=1.19.0",
+    "pipecat-limops>=0.1.0",
+    "pipecatcloud",
+]
+
+[dependency-groups]
+dev = [
+    # The `pipecat eval` command and its local speech models
+    "pipecat-ai[evals]>=1.19.0",
+    "pyright",
+    "ruff",
+]
+
+[tool.pyright]
+include = ["bot.py"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

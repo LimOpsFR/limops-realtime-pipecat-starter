@@ -1,0 +1,50 @@
+# Conversations with the bot, speech in and speech out. Start the bot with
+# `uv run bot.py`, then in another terminal:
+#
+#   uv run pipecat eval run evals/receptionist.yaml -v
+#
+# The speech models run on your computer and are downloaded on the first run.
+
+name: receptionist
+
+user:
+  modality: audio
+  speech:
+    service: kokoro
+    voice: af_heart
+    sample_rate: 16000
+
+judge:
+  modality: audio
+  transcription:
+    service: moonshine
+    model: small-streaming
+
+scenarios:
+  - name: opening_hours
+    turns:
+      - expect:
+          - event: response
+            text_contains: "help you"
+      - user: "What are your opening hours?"
+        expect:
+          - event: function_call
+            calls:
+              - name: get_opening_hours
+
+  - name: booking
+    turns:
+      - expect:
+          - event: response
+            text_contains: "help you"
+      - user: "I would like a table for four on December twenty-eighth at eight in the evening. My name is Smith."
+        expect:
+          - event: response
+      - user: "Yes, that is right. Please book it."
+        expect:
+          - event: function_call
+            calls:
+              - name: book_table
+                args:
+                  time: "20:00"
+                  guests: 4
