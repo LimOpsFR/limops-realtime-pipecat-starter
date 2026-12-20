@@ -10,8 +10,9 @@ model or text-to-speech service to set up.
 ## Get started
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
-2. Create a LimOps API key with the `voiceai:realtime` scope, which isn't granted by default. See the
-   [LimOps documentation](https://www.limops.net/api/docs/realtime).
+2. [Create a LimOps account](https://www.limops.net/inscription), then
+   [an API key](https://www.limops.net/settings/api-tokens) with the `voiceai:realtime` scope, which
+   isn't granted by default.
 3. Create your project with **Use this template** at the top of this page, or clone the repository.
 4. Install the dependencies and create your `.env` file:
 
