@@ -1655,7 +1655,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "pipecat-ai", extras = ["daily", "runner", "webrtc", "websocket"], specifier = ">=1.19.0" },
-    { name = "pipecat-limops", specifier = ">=0.1.0" },
+    { name = "pipecat-limops", specifier = ">=0.2.0" },
     { name = "pipecatcloud" },
 ]
 
@@ -2751,15 +2751,15 @@ wheels = [
 
 [[package]]
 name = "pipecat-limops"
-version = "0.1.0"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pipecat-ai" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3d/0b/fc94f48ebea1ff2313dbd17eb5ed29b63dc8bafcc16afc06fda3f88ee7ed/pipecat_limops-0.1.0.tar.gz", hash = "sha256:ed71c91e397a643a617439953a0ed3f571cb03445f5e4f428ae17d2267a832a6", size = 16243, upload-time = "2026-12-20T14:55:17.606Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/dc/8a/eb70056864340eab53fd3366ca3ca5c4e6d83d264aefc73d4961c2da7865/pipecat_limops-0.2.0.tar.gz", hash = "sha256:16d1bd6e957b2a36374f0c2fa7c8ca0052a8339994a76caa56676752a95250d9", size = 16182, upload-time = "2026-12-23T11:28:55.784Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c5/75/2fb85dbebcc6ab75524416d0dbc1446689a9a3e81e8c33e009f61c9b9395/pipecat_limops-0.1.0-py3-none-any.whl", hash = "sha256:dc9ee12b0f0fb6384f4eb0aa989ba0ef4bb5689e7893637ae82bddb69709c3a7", size = 10988, upload-time = "2026-12-20T14:55:16.695Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/2f/258589dcc56a84af34bd3912c3999bc3b98371d6c6ae64b5080d1fa0d20c/pipecat_limops-0.2.0-py3-none-any.whl", hash = "sha256:52dde8cd360a787e0840c50f9e76457edcf82dd9f9dafcb430371deedf7bd508", size = 10885, upload-time = "2026-12-23T11:28:54.997Z" },
 ]
 
 [[package]]
